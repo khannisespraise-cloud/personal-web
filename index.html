@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aguba Night Praise </title>
+  <meta name="description" content="Portfolio of Nakijjo Maria, expert in graphic design and coding." />
+  <style>
+    :root{
+      --bg: #f7f7fb;
+      --card: #ffffff;
+      --text: #1a1a1a;
+      --muted: #555;
+      --brand: #7c3aed;
+      --shadow: 0 8px 24px rgba(0,0,0,.08);
+    }
+    * {box-sizing: border-box;}
+    html, body {margin: 0; padding: 0; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: var(--text); background: var(--bg);}
+    header {border-bottom: 1px solid #eaeaf0; background:#fff; position: sticky; top:0; z-index: 1000;}
+    .container {max-width: 1000px; margin: 0 auto; padding: 0 20px;}
+    .nav {display:flex; align-items:center; justify-content:space-between; height: 72px;}
+    .logo {font-weight: 800; letter-spacing: .5px; color: var(--brand);}
+    nav ul {list-style: none; display:flex; gap: 14px; padding: 0; margin: 0;}
+    nav a {text-decoration: none; color: #333; padding: 8px 12px; border-radius: 6px; font-weight: 600;}
+    nav a:hover {background: #f0f0f0;}
+    .hero {display:grid; grid-template-columns: 1fr 0.9fr; gap: 28px; align-items: center; padding: 40px 0 20px;}
+    .badge {display:inline-flex; align-items:center; gap:8px; padding:6px 12px; background:#e9f5ff; color:#1b6bd6; border-radius:999px; font-weight:600; font-size:.9rem; margin-bottom: 8px;}
+    h1 {font-size: 2.6rem; margin: 8px 0 6px; line-height: 1.05;}
+    p {color: var(--muted); font-size: 1.05rem; line-height: 1.6;}
+    .cta {display:flex; gap:12px; margin-top: 14px;}
+    .btn {padding:12px 18px; border-radius:8px; border:1px solid #ccc; text-decoration: none; background:#fff; color:#111; font-weight:700;}
+    .btn.primary{background: var(--brand); color:#fff; border-color: var(--brand);}
+    .about {display:flex; align-items: center; gap: 20px;}
+    .photo {flex: 0 0 260px; height: 260px; border-radius: 16px; overflow: hidden; box-shadow: var(--shadow); background:#ddd;}
+    .photo img {width:100%; height:100%; object-fit: cover;}
+    .card {background: var(--card); border-radius: 12px; padding: 20px; box-shadow: var(--shadow); border: 1px solid #eee;}
+    .section {padding: 40px 0 60px;}
+    .section h2 {margin: 0 0 12px; font-size: 2rem;}
+    .grid {display:grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 18px;}
+    .skill {display:flex; align-items:center; justify-content:space-between; padding: 8px 0;}
+    .projects {display:grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px;}
+    .project {border-radius: 12px; overflow: hidden; border: 1px solid #eee; background:#fff;}
+    .project img {width:100%; height:160px; object-fit: cover; display:block;}
+    .project .info {padding: 12px;}
+    footer {text-align:center; padding: 20px 0; color:#666; font-size: .9rem;}
+    @media (max-width: 800px){
+      .hero {grid-template-columns: 1fr; text-align:left;}
+      .photo {width:100%; height: auto; aspect-ratio: 4/3;}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav" aria-label="Main navigation">
+      <div class="logo">Aguba Night Praise</div>
+      <nav aria-label="Site">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="home" style="padding-top:20px;">
+    <section class="hero" aria-label="Intro">
+      <div>
+        <span class="badge" aria-label="Specialization">Graphic Design & Coding</span>
+        <h1>Aguba Night Praise Graphic Designer & Front-End Coder</h1>
+        <p>I craft visually compelling brands and pixel-perfect interfaces. With a blend of design thinking and front-end skills, I help you communicate clearly and work beautifully across devices.</p>
+        <div class="cta">
+          <a href="#contact" class="btn primary">Hire Me</a>
+          <a href="#projects" class="btn" aria-label="View featured projects">View Projects</a>
+        </div>
+      </div>
+      <div class="photo" aria-label="Portrait of Aguba Night Praise">
+        <!-- Replace the src with Nakijjo Maria's actual image -->
+        <img src="download.jpg" alt="Portrait of Aguba Night Praise " />
+      </div>
+    </section>
+
+    <section id="about" class="section" aria-label="About Aguba">
+      <div class="about">
+        <div class="card" style="flex:1;">
+          <h2>About Aguba Night Praise</h2>
+          <p>With over 2 years of experience in graphic design and web development, Praise helps clients define strong visual identities and translate them into effective digital products. Her work blends typography, color, layout, and clean code to achieve cohesive, accessible experiences.</p>
+          <p>Known for attention to detail, fast iteration, and close collaboration with clients—from startups to small businesses.</p>
+        </div>
+        <div class="card" style="flex:1;">
+          <h2>Education & Experience</h2>
+          <ul style="margin:0; padding-left:18px;">
+            <li>B.A. in Graphic Design, [University Name]</li>
+            <li>Frontend Developer Certification</li>
+            <li>Freelance designer and developer for 5+ years</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section" aria-label="Skills">
+      <h2>Skills</h2>
+      <div class="grid" id="skill-grid" aria-label="Skills grid">
+        <div class="card" aria-label="Graphic design skills">
+          <strong>Graphic Design</strong>
+          <div class="skill"><span>Brand Identity</span><span>9/10</span></div>
+          <div class="skill"><span>Logo Design</span><span>9/10</span></div>
+          <div class="skill"><span>Typography</span><span>9/10</span></div>
+          <div class="skill"><span>Color Theory</span><span>9/10</span></div>
+        </div>
+        <div class="card" aria-label="Coding skills">
+          <strong>Coding & Web</strong>
+          <div class="skill"><span>HTML/CSS</span><span>10/10</span></div>
+          <div class="skill"><span>JavaScript</span><span>9/10</span></div>
+          <div class="skill"><span>Accessibility</span><span>8/10</span></div>
+          <div class="skill"><span>Performance</span><span>9/10</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section" aria-label="Projects">
+      <h2>Featured Projects</h2>
+      <p>A selection of branding and web projects showcasing design and code work.</p>
+      <div class="projects" aria-label="Projects grid">
+        <article class="project">
+          <img src="https://images.unsplash.com/photo-1559730651-7f0d0e3f9d23?q=80&w=1200&auto=format&fit=crop" alt="Brand identity project thumbnail">
+          <div class="info">
+            <strong>Brand Identity for FreshLeaf</strong>
+            <p>Logo, color system, and stationery for a modern wellness brand.</p>
+          </div>
+        </article>
+        <article class="project">
+          <img src="https://images.unsplash.com/photo-1499959069119-1b67a1d3d6a9?q=80&w=1200&auto=format&fit=crop" alt="Website design project thumbnail">
+          <div class="info">
+            <strong>Responsive Website for Northmere</strong>
+            <p>Clean UI, accessible components, and performant front-end.</p>
+          </div>
+        </article>
+        <article class="project">
+          <img src="https://images.unsplash.com/photo-1527443154391-507e9dc6c5d2?q=80&w=1200&auto=format&fit=crop" alt="UI/UX design project thumbnail">
+          <div class="info">
+            <strong>UI Refresh for EchoLab</strong>
+            <p>Design system and interactive prototypes.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section" aria-label="Contact">
+      <h2>Contact</h2>
+      <p>Interested in working together? Send a note about your project and timeline.</p>
+      <!-- Read the Formbutton docs at formspree.io/formbutton/docs. See more examples at codepen.io/formspree -->
+<script src="https://formspree.io/js/formbutton-v1.min.js" defer></script>
+<script>
+  /* paste this line in verbatim */
+  window.formbutton=window.formbutton||function(){(formbutton.q=formbutton.q||[]).push(arguments)};
+  /* customize formbutton below*/     
+  formbutton("create", {
+    action: "https://formspree.io/f/mwpaoagn",
+    title: "How can we help?",
+    fields: [
+      { 
+        type: "email", 
+        label: "Email:", 
+        name: "email",
+        required: true,
+        placeholder: "your@email.com"
+      },
+      {
+        type: "textarea",
+        label: "Message:",
+        name: "message",
+        placeholder: "What's on your mind?",
+      },
+      { type: "submit" }      
+    ],
+    styles: {
+      title: {
+        backgroundColor: "gray"
+      },
+      button: {
+        backgroundColor: "gray"
+      }
+    }
+  });
+</script>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 Aguba Night Praise. All rights reserved.
+  </footer>
+</body>
+</html>
